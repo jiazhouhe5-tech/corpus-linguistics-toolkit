@@ -1,0 +1,4 @@
+interface:
+  display_name: "语料库语言学研究"
+  short_description: "按研究问题自动选择语料采集、清洗、统计分析与原文例证，生成可复核的课程作业结果"
+  default_prompt: "用 $corpus-linguistics 根据我的研究问题和语料来源完成分析。"

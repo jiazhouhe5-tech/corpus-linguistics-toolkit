@@ -1,0 +1,37 @@
+id	source	period	locator	anchor	context	expected_metric	expected_scope	expected_status	expected_basis
+N01	now-proxy	FY2025	Compensation committee letter	$600 million	Now Assist product sales exceeded $600 million in annual contract value in FY2025.	ACV	Product	Actual	Operating KPI
+N02	now-proxy	FY2026	Compensation committee letter	$1 billion	Now Assist annual contract value is on track to exceed $1 billion in FY2026.	ACV	Product	Guidance	Operating KPI
+N03	now-proxy	FY2025	Compensation committee letter	98 percent	ServiceNow reported a 98% subscription renewal rate in 2025.	Renewal rate	Company	Actual	Operating KPI
+N04	now-proxy	FY2025	Compensation committee letter	$5 million	Over 600 ServiceNow customers spend more than $5 million a year with the company.	Customer count	Company	Actual	Operating KPI
+N05	now-release	FY2025	Full-year actuals table	$13,278	ServiceNow FY2025 total revenue on a GAAP basis was $13,278 million.	Revenue	Company	Actual	GAAP
+N06	now-release	FY2025	Full-year actuals table	$12,883	ServiceNow FY2025 GAAP subscription revenue came to $12,883 million.	Subscription revenue	Company	Actual	GAAP
+N07	now-release	FY2025	Full-year actuals table	$12,797	On a constant-currency basis, ServiceNow FY2025 subscription revenue was $12,797 million.	Subscription revenue	Company	Actual	Constant currency
+N08	now-release	FY2025	Full-year actuals table	$395	ServiceNow's FY2025 GAAP professional services and other revenue totaled $395 million.	Services revenue	Company	Actual	GAAP
+N09	now-release	FY2025	Full-year actuals table	77.5%	ServiceNow FY2025 GAAP total gross margin was 77.5%.	Gross margin	Company	Actual	GAAP
+N10	now-release	FY2025	Full-year actuals table	$1,824	For FY2025, ServiceNow reported $1,824 million of GAAP operating income.	Operating income	Company	Actual	GAAP
+N11	now-release	FY2025	Full-year actuals table	$4,636	ServiceNow generated $4,636 million in FY2025 free cash flow, a non-GAAP measure.	Free cash flow	Company	Actual	Non-GAAP
+N12	now-release	Q4 FY2025	Fourth-quarter actuals table	$3,466	ServiceNow reported Q4 FY2025 GAAP subscription revenue of $3,466 million.	Subscription revenue	Company	Actual	GAAP
+N13	now-release	Q4 FY2025	Fourth-quarter actuals table	$12.85	ServiceNow reported current remaining performance obligations (cRPO) of $12.85 billion at quarter-end.	cRPO	Company	Actual	Operating KPI
+N14	now-release	Q4 FY2025	Fourth-quarter actuals table	$28.2	Remaining performance obligations (RPO) at the quarter-end were $28.2 billion for ServiceNow.	RPO	Company	Actual	Operating KPI
+N15	now-release	Q1 FY2026	Financial outlook table	$3,650	ServiceNow guided to $3,650–$3,655 million in Q1 FY2026 GAAP subscription revenue.	Subscription revenue	Company	Guidance	GAAP
+N16	now-release	FY2026	Financial outlook table	$15,530	ServiceNow expects GAAP subscription revenue between $15,530 million and $15,570 million in FY2026.	Subscription revenue	Company	Guidance	GAAP
+N17	now-release	FY2026	Financial outlook table	82%	ServiceNow projected a non-GAAP subscription gross margin of 82% for FY2026.	Subscription gross margin	Company	Guidance	Non-GAAP
+N18	now-release	FY2026	Financial outlook table	36%	ServiceNow guided to a non-GAAP free cash flow margin of 36% in FY2026.	Free cash flow margin	Company	Guidance	Non-GAAP
+U01	path-release	Q4 FY2026	Fourth-quarter financial highlights	$1.853 billion	UiPath total ARR stood at $1.853 billion on January 31, 2026.	ARR	Company	Actual	Operating KPI
+U02	path-release	Q4 FY2026	Fourth-quarter financial highlights	$481 million	UiPath reported GAAP revenue of $481 million in Q4 FY2026.	Revenue	Company	Actual	GAAP
+U03	path-release	Q4 FY2026	Fourth-quarter financial highlights	$70 million	Net new ARR was $70 million at UiPath in Q4 FY2026.	Net new ARR	Company	Actual	Operating KPI
+U04	path-release	Q4 FY2026	Fourth-quarter financial highlights	107 percent	UiPath posted a dollar-based net retention rate of 107% in Q4 FY2026.	Net retention	Company	Actual	Operating KPI
+U05	path-release	Q4 FY2026	Fourth-quarter financial highlights	85 percent	The UiPath GAAP gross margin for Q4 FY2026 was 85%.	Gross margin	Company	Actual	GAAP
+U06	path-release	Q4 FY2026	Fourth-quarter financial highlights	$150 million	UiPath's Q4 FY2026 non-GAAP operating income totaled $150 million.	Operating income	Company	Actual	Non-GAAP
+U07	path-release	Q4 FY2026	Fourth-quarter financial highlights	$182 million	UiPath generated Q4 FY2026 operating cash flow of $182 million.	Operating cash flow	Company	Actual	GAAP
+U08	path-release	FY2026	Full-year financial highlights	$1.611 billion	UiPath generated $1.611 billion in full-year FY2026 GAAP revenue.	Revenue	Company	Actual	GAAP
+U09	path-release	FY2026	Full-year financial highlights	$186 million	UiPath delivered $186 million in FY2026 net new ARR.	Net new ARR	Company	Actual	Operating KPI
+U10	path-release	FY2026	Full-year financial highlights	83 percent	UiPath reported an FY2026 GAAP gross margin of 83%.	Gross margin	Company	Actual	GAAP
+U11	path-release	FY2026	Full-year financial highlights	$57 million	UiPath reported FY2026 GAAP operating income of $57 million.	Operating income	Company	Actual	GAAP
+U12	path-release	FY2026	Full-year financial highlights	$372 million	UiPath's full-year FY2026 non-GAAP adjusted free cash flow was $372 million.	Free cash flow	Company	Actual	Non-GAAP
+U13	path-release	Q1 FY2027	Financial outlook	$395 million	UiPath expects $395 to $400 million in GAAP revenue in Q1 FY2027.	Revenue	Company	Guidance	GAAP
+U14	path-release	Q1 FY2027	Financial outlook	$1.894 billion	UiPath guided to Q1 FY2027 ARR of $1.894–$1.899 billion at April 30, 2026.	ARR	Company	Guidance	Operating KPI
+U15	path-release	FY2027	Financial outlook	$1.754 billion	UiPath expects FY2027 GAAP revenue of $1.754 to $1.759 billion.	Revenue	Company	Guidance	GAAP
+U16	path-release	FY2027	Financial outlook	$2.051 billion	UiPath projects FY2027 ARR of $2.051 to $2.056 billion at January 31, 2027.	ARR	Company	Guidance	Operating KPI
+U17	path-release	FY2027	Financial outlook	$415 million	UiPath expects FY2027 non-GAAP operating income of about $415 million.	Operating income	Company	Guidance	Non-GAAP
+U18	path-release	March 2026	Stock repurchase program	$500 million	The UiPath board authorized a buyback of up to $500 million.	Buyback authorization	Company	Authorization	Capital allocation
