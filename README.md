@@ -1,33 +1,16 @@
 # Corpus Linguistics Toolkit
 
-A Codex skill and Python toolkit for building comparable corpora, selecting analyses and tracing findings to source text. The interview demo applies that workflow to public AI commercialization disclosures.
+A Codex skill and Python toolkit for building comparable corpora, selecting analyses, and tracing findings to source text.
 
-[Evidence workbook](docs/AI-Disclosure-Evidence.xlsx) · [English interview brief](docs/brief.md) · [90-second walkthrough](docs/walkthrough.mp4) · [Evaluation](docs/evaluation.csv)
+## Featured demo · 从财报到投资者提问
 
-![AI commercialization evidence tracker with ServiceNow and UiPath disclosures](docs/preview.png)
+This case compares FY2022 annual reports and SSE e-Interaction questions for three A-share brokers: CITIC Securities, Huatai Securities, and CSC Financial. It uses their common filing date to compare two 30-day windows, applying the Skill's Chinese word-sequence, collocation, and BERTopic modules. The single page contains company filters, the event timeline, evidence from the filings, and four shared model views: topic shares, keywords, hierarchy, and cosine similarity.
 
-## Replay the demo
+[Open the demo file](docs/index.html) · [Study configuration](examples/broker-annual-reports/)
 
-From a clone, run this command with Python 3.10 or later. It works offline with the standard library. Open `demo-run/index.html` for the interactive report. The prebuilt offline report and workbook are in `docs/`.
+On the demo file page, select **Download raw file**, then open the downloaded HTML in a browser. The demo contains aggregates, references to public reports, and paraphrased examples. The study corpus is held separately. There are 1,161 cleaned historical records and 39 questions in the two event windows (15 before and 24 after). Window differences are descriptive.
 
-```sh
-python examples/run_demo.py --out demo-run
-```
-
-## What the case shows
-
-ServiceNow reported more than $600 million in FY2025 Now Assist annual contract value. UiPath reported $1.853 billion in company-wide annualized renewal run-rate as of January 31, 2026. The case records product scope and company scope separately, keeps guidance distinct from reported results, and brings a reviewer back to the issuer's document.
-
-The sample contains 36 manually labeled statement paraphrases from three historical issuer disclosures. Source, reporting period and numeric search text are curated metadata. The demo rules infer metric, product or company scope, statement status and reporting basis. A separate run invokes the original corpus skill to find term occurrences and produce concordance evidence. It works on the sample paraphrases. The dashboard labels them as paraphrases and links to the issuer originals for citation.
-
-| Field | Disclosure rules | Keyword baseline |
-| --- | ---: | ---: |
-| Metric | 33 / 36 | 21 / 36 |
-| Scope | 36 / 36 | 34 / 36 |
-| Actual, guidance or authorization | 36 / 36 | 29 / 36 |
-| Reporting basis | 35 / 36 | 31 / 36 |
-
-This is a curated development sample from two companies. Its scores describe classification of the supplied statements. Benchmarking automatic extraction from raw filings would require separately labeled source spans and unseen issuers. The three metric misses in this run are the customer-count statement with a spend threshold, subscription gross margin and free cash flow margin. Review those examples in the [evaluation rows](docs/evaluation.csv).
+![BERTopic topic shares, keywords, hierarchy, and cosine similarity](docs/financial-discourse-topics.png)
 
 ## Use the research skill
 
@@ -37,4 +20,4 @@ The underlying workflow supports public web sampling, cleaning, word sequences, 
 
 ## Code and data
 
-The MIT license covers the repository's original code and documentation. The public example contains original paraphrases, normalized labels, minimal numeric locators and links to the issuers. Issuer filings retain their respective rights. The repository excludes local coursework, crawled full text and model caches. Source provenance is recorded in [sources.json](examples/sources.json).
+The MIT license covers the original code and documentation. The case includes aggregate results, report links, and paraphrased examples. Annual reports and historical questions retain their respective rights.

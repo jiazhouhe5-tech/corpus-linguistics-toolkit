@@ -140,7 +140,9 @@ def topics(docs, tokenizer, config, out, base=None):
         embedding_model = SentenceTransformer(checkpoint(embedding_name, base))
         embeddings = embedding_model.encode(cleaned, show_progress_bar=False)
         input_policy = f"encoder_max_seq_length={embedding_model.max_seq_length}"
-    model = BERTopic(min_topic_size=size,
+    # BERTopic's English preprocessing discards non-Latin tokens.
+    topic_language = "english" if all(d["language"] == "en" for d in docs) else "multilingual"
+    model = BERTopic(language=topic_language, min_topic_size=size,
                      umap_model=UMAP(n_neighbors=min(15, len(docs) - 1),
                                      n_components=min(5, len(docs) - 2), metric="cosine",
                                      random_state=seed),
